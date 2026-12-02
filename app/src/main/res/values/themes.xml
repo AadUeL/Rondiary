@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Rondiary" parent="android:Theme.Material.NoActionBar" />
+
+    <style name="Theme.RondiaryStarting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#111413</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_empty</item>
+        <item name="postSplashScreenTheme">@style/Theme.Rondiary</item>
+    </style>
+</resources>
